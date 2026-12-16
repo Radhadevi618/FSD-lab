@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors & Basic Styling</title>
+    <style>
+        .highlight{
+            font-size: 20px;
+            color:darkblue;
+        }
+        #card{
+            font-size:18px;
+        }
+        p {
+            color:aqua;
+        }
+        a[href*="http"] {
+            background-color: yellow;
+        }
+        a:hover{
+            background-color: #0056b3;
+        }
+        /* Styles the first letter of a paragraph */
+        p::first-letter {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        /* Styles every even row in a table */
+        li:nth-child(even) {
+            background-color: #158b4a;
+        }
+        h2::before {
+            content: "🔗 ";
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Selectors & Basic Styling</h1>
+    <div id="card">
+    <h1>This is heading 1</h1></div>
+    <h2>This is heading 2</h2>
+    <h3>This is heading 3</h3>
+
+    <p>This is a paragraph</p>
+    <p>This is a paragraph</p>
+    <p>This is a paragraph</p>
+
+    <ol>
+        <div class="highlight"> 
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+        <li>Item 4</li>
+        </div>
+    </ol>
+
+    <a href="www.w3schools.com" target="_blank">W3schools.com</a>
+    <a href="http://www.google.com" target="_blank">google.com</a>
+    <a href="https://www.amazon.com" target="_blank">amazon.com</a>
+    <a href="https://www.facebook.com" target="_blank">facebook.com</a>
+</body>
+</html>
